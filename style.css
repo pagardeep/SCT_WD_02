@@ -1,0 +1,124 @@
+:root {
+    --bg: linear-gradient(135deg, #1e3c72, #2a5298);
+    --card: rgba(255, 255, 255, 0.1);
+    --text: white;
+}
+
+body.light {
+    --bg: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    --card: white;
+    --text: black;
+}
+
+body {
+    margin: 0;
+    font-family: Segoe UI;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: var(--text);
+    transition: 0.4s;
+}
+
+.container {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.time {
+    font-size: 2.4rem;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.buttons button {
+    padding: 14px 22px;
+    margin: 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    font-size: 16px;
+    min-width: 90px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+
+/* Button Colors */
+
+.start {
+    background: #28a745;
+    color: white;
+}
+
+.pause {
+    background: #ffc107;
+    color: black;
+}
+
+.reset {
+    background: #dc3545;
+    color: white;
+}
+
+.lap {
+    background: #17a2b8;
+    color: white;
+}
+
+.theme {
+    background: #6f42c1;
+    color: white;
+}
+
+.stats {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+ul {
+    margin-top: 15px;
+    max-height: 150px;
+    overflow-y: auto;
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+ul li {
+    padding: 6px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+}
+
+.deleteLap {
+    cursor: pointer;
+    color: red;
+    font-weight: bold;
+}
+
+@media(max-width:450px) {
+    .container {
+        width: 95%;
+    }
+}
